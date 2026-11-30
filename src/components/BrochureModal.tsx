@@ -44,7 +44,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <h2 className="text-xl font-black text-slate-900">
-                  Official Event Brochure (Horizontal 3-Page)
+                  Official Event Brochure
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800">
                   3 Pages
@@ -171,7 +171,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto w-full text-left text-xs">
                 <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
                   <span className="text-slate-400 block font-semibold">Fest Dates</span>
-                  <strong className="text-slate-900 font-bold text-sm">December 2026</strong>
+                  <strong className="text-slate-900 font-bold text-sm">22 December 2026</strong>
                 </div>
                 <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
                   <span className="text-slate-400 block font-semibold">Venue</span>
