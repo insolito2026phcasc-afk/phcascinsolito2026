@@ -509,12 +509,12 @@ export const GENERAL_RULES = [
 
 export const FESTIVAL_INFO = {
   name: 'INSOLITO 2026',
-  college: 'Pillai HOC College of Arts, Science and Commerce (PHCASC)',
+  college: 'Pillai HOC College of Arts, Science and Commerce (Autonomous), Rasayani',
   collegeWebsite: 'https://phcasc.ac.in',
   address: 'Pillai HOC Educational Campus, Rasayani, Tal. Khalapur, Dist. Raigad, Maharashtra - 410207',
-  dates: 'December 2026',
+  dates: '22 December 2026',
   registrationStatus: 'Registrations Open',
-  email: 'insolito.phcasc@mes.ac.in',
+  email: 'insolito2026phcasc@gmail.com',
   brochurePdfPath: '/brochure.pdf',
 };
 
