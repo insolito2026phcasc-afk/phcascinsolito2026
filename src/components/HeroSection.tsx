@@ -129,7 +129,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <div className="flex justify-center mb-1 text-rose-600">
               <Calendar className="w-5 h-5" />
             </div>
-            <div className="text-2xl font-black text-slate-900">2 Dec 2026</div>
+            <div className="text-2xl font-black text-slate-900">22 Dec 2026</div>
             <div className="text-xs text-slate-500 font-medium">PHCASC Campus, Rasayani</div>
           </div>
         </div>
